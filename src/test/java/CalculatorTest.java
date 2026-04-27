@@ -2,13 +2,13 @@ import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 public class CalculatorTest {
-/*    @Test
+    @Test
     public void testAdd1() {
         Calculator calculator = new Calculator();
         int actualResult = calculator.sum(2, 3);
         int expectedResult = 5;
         Assertions.assertEquals(expectedResult, actualResult);
-    }*/
+    }
 
     @Test
     public void testDivide1() {
@@ -18,9 +18,9 @@ public class CalculatorTest {
         Assertions.assertEquals(expectedResult, actualResult);
     }
 
-/*    @Test
+    @Test
     public void testDivide2() {
         Calculator calculator = new Calculator();
         Assertions.assertThrows(IllegalArgumentException.class, () -> calculator.divide(3, 0));
-    }*/
+    }
 }
