@@ -16,10 +16,10 @@ jobs:
       - uses: actions/checkout@v4
 
       # 3. Cài đặt Java (Chọn bản 17 hoặc bản bạn đang dùng trong pom.xml)
-      - name: Set up JDK 25
+      - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
-          java-version: '25'
+          java-version: '17'
           distribution: 'temurin'
           cache: maven
 
