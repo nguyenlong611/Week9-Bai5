@@ -29,6 +29,7 @@ jobs:
 
       # 5. Lưu trữ báo cáo JaCoCo (Artifact)
       - name: Upload JaCoCo Report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: jacoco-report
